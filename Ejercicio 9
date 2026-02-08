@@ -1,0 +1,9 @@
+
+try:
+  mynum = int(input("Ingresa un numero: "))
+except:
+  print("Has ingresado un valor no valido")
+else:
+  print(mynum)
+finally:
+  print("Esto siempre se ejecuta")
